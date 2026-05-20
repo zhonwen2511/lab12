@@ -1,0 +1,54 @@
+{
+  "orders": {
+    "123": {
+      "category": "电子产品",
+      "buy_date": "2026-05-18",
+      "price": 2999,
+      "return_status": "approved"
+    },
+    "456": {
+      "category": "服饰",
+      "buy_date": "2026-05-11",
+      "price": 399,
+      "return_status": "approved"
+    },
+    "789": {
+      "category": "家居",
+      "buy_date": "2026-05-15",
+      "price": 129,
+      "return_status": "none"
+    }
+  },
+  "returns": [
+    {
+      "order_id": "123",
+      "reason": "商品有质量问题，屏幕损坏无法点亮",
+      "return_code": "RET-75450B40",
+      "status": "approved"
+    },
+    {
+      "order_id": "456",
+      "reason": "颜色不合适，不喜欢了",
+      "return_code": "RET-9EA43D94",
+      "status": "approved"
+    },
+    {
+      "order_id": "123",
+      "reason": "123， 不喜欢了",
+      "return_code": "RET-E96C2E46",
+      "status": "approved"
+    },
+    {
+      "order_id": "456",
+      "reason": "456， 不喜欢了",
+      "return_code": "RET-E6063F38",
+      "status": "approved"
+    },
+    {
+      "order_id": "123",
+      "reason": "屏幕坏了",
+      "return_code": "RET-50142ABE",
+      "status": "approved"
+    }
+  ]
+}
